@@ -1,0 +1,13 @@
+name = "sera-product-order-notifier"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+FIREBASE_PROJECT_ID = "sera-product"
+ALLOWED_ORIGINS = "https://seraproduct.com,https://www.seraproduct.com"
+
+# নিচের তিনটি Secret অবশ্যই `npx wrangler secret put <NAME>` দিয়ে সেট করবেন।
+# কখনোই এখানে Hardcode করবেন না:
+# - FIREBASE_CLIENT_EMAIL
+# - FIREBASE_PRIVATE_KEY
+# - CLIENT_REQUEST_SECRET
